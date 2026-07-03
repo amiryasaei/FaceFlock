@@ -39,7 +39,7 @@ Build on a **Windows 10+** PC (PyInstaller and Inno Setup cannot cross-compile f
 
 - Python 3.11+
 - [Inno Setup 6](https://jrsoftware.org/isinfo.php)
-- Logo at `faceflock/gui/assets/church_logo.png` (used for the app UI and Windows icons)
+- Logo at `faceflock/gui/assets/app_logo.png` (used for the app UI and Windows icons)
 
 **One-command release**
 
@@ -49,7 +49,7 @@ Build on a **Windows 10+** PC (PyInstaller and Inno Setup cannot cross-compile f
 
 This script:
 
-1. Generates `packaging/FaceFlock.ico` from `church_logo.png`
+1. Generates `packaging/FaceFlock.ico` from `app_logo.png`
 2. Builds `dist/FaceFlock/FaceFlock.exe` with PyInstaller (no Python needed on volunteer PCs)
 3. Compiles `dist/FaceFlockSetup.exe` with Inno Setup (Start Menu + optional desktop shortcut)
 4. Zips `FaceFlockSetup.exe` + `INSTALL.txt` → `dist/FaceFlock-Windows-<version>.zip`

@@ -56,7 +56,7 @@ FaceFlock/
 │       ├── theme.py         # Forces light/Fusion theme
 │       ├── branding.py      # APP_NAME, LOGO_PATH constants
 │       └── assets/
-│           └── church_logo.png
+│           └── app_logo.png
 ├── tests/                   # pytest unit + integration tests
 ├── packaging/               # Windows installer assets
 │   ├── FaceFlock.iss       # Inno Setup 6 script
@@ -522,7 +522,7 @@ Forces Fusion style + explicit white QPalette. Accent: `#0078d4`.
 
 ### `gui/branding.py`
 - `APP_NAME = "FaceFlock"`
-- `LOGO_PATH` — absolute Path to `assets/church_logo.png`
+- `LOGO_PATH` — absolute Path to `assets/app_logo.png`
 
 ---
 
