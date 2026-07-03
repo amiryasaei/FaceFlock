@@ -1,0 +1,28 @@
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mpl/
+.mypy_cache/
+build/
+dist/
+*.spec.bak
+
+# Windows packaging artifacts
+packaging/FaceFlock.ico
+packaging/redist/vc_redist.x64.exe
+dist/*.zip
+dist/*Setup.exe
+
+# InsightFace weights (offline bundle under faceflock/models/)
+faceflock/models/**/*
+!faceflock/models/.gitkeep
+
+# Local indices and sample media
+data/
+
+# OS / editor cruft
+.DS_Store
+.claude/settings.local.json

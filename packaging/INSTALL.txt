@@ -1,0 +1,19 @@
+FaceFlock — Installation (Windows)
+
+1. Extract this zip file to a folder (for example, your Downloads folder).
+
+2. Double-click "FaceFlock Setup" (FaceFlockSetup.exe).
+
+3. Follow the on-screen steps. When finished, open FaceFlock from your
+   desktop or the Start Menu.
+
+First time you use the app:
+- You will be asked where your event photos and member portrait folders are.
+- The first photo scan needs an internet connection once to download AI
+  components. After that, scanning works offline.
+
+If Windows shows a security warning about an unknown publisher, click
+"More info" and then "Run anyway". This is normal for apps that are not
+yet code-signed.
+
+Support: contact the person who sent you this software.

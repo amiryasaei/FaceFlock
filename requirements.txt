@@ -1,0 +1,23 @@
+# Runtime dependencies (install on volunteer machines / CI for packaging)
+insightface>=0.7.3
+# ONNX Runtime — installed conditionally by platform so one requirements file
+# works on every machine and always launches:
+#   • Windows -> onnxruntime-directml: uses ANY DirectX 12 GPU (Intel Arc,
+#     NVIDIA, AMD) and automatically falls back to CPU when there is none.
+#     Needs NO CUDA toolkit or extra drivers (DirectML ships with Windows
+#     10/11), which makes it the most reliable "install and it just runs"
+#     option for non-technical volunteers.
+#   • macOS / Linux -> onnxruntime: plain CPU build. (Neither onnxruntime-gpu
+#     nor onnxruntime-directml ships macOS wheels.) Fine for dev and the UI.
+# Exactly ONE of these installs per platform, so they never conflict.
+onnxruntime-directml>=1.17.0; sys_platform == "win32"
+onnxruntime>=1.17.0; sys_platform != "win32"
+numpy>=1.26.0
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+pillow-heif>=0.16.0
+lancedb>=0.10.0
+pyarrow>=15.0.0
+pandas>=2.2.0
+PyQt6>=6.7.0
+tqdm>=4.66.0

@@ -1,0 +1,4 @@
+go to the directory of the folder and run this to zip necessary 
+zip -r ehic-vision-src.zip . \
+  -x ".venv/*" ".venv312/*" "data/*" "*/__pycache__/*" ".git/*" \
+     "faceflock/models/models/*"
